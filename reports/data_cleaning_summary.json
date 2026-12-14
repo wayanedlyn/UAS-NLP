@@ -1,0 +1,76 @@
+{
+    "nama_proyek": "Klasifikasi Topik Pertanyaan Mahasiswa FaST",
+    "input_file": "C:\\2313231018_Edlyn_ProjectUAS_NLP_GitHub\\data\\dataset_pertanyaan_fast.csv",
+    "total_data_awal": 40,
+    "missing_values": {
+        "text": 0,
+        "label": 0
+    },
+    "baris_kosong_dihapus": 0,
+    "pertanyaan_kosong_setelah_preprocessing": 0,
+    "duplikat_identik_dihapus": 0,
+    "total_data_akhir": 40,
+    "jumlah_kategori": 5,
+    "distribusi_kategori": {
+        "0": 8,
+        "1": 8,
+        "2": 8,
+        "3": 8,
+        "4": 8
+    },
+    "rasio_split_target": {
+        "train": 0.6,
+        "validation": 0.2,
+        "test": 0.2
+    },
+    "pembagian_dataset": {
+        "train": {
+            "jumlah": 25,
+            "persentase": 62.5,
+            "distribusi_label": {
+                "0": 5,
+                "1": 5,
+                "2": 5,
+                "3": 5,
+                "4": 5
+            }
+        },
+        "validation": {
+            "jumlah": 10,
+            "persentase": 25.0,
+            "distribusi_label": {
+                "0": 2,
+                "1": 2,
+                "2": 2,
+                "3": 2,
+                "4": 2
+            }
+        },
+        "test": {
+            "jumlah": 5,
+            "persentase": 12.5,
+            "distribusi_label": {
+                "0": 1,
+                "1": 1,
+                "2": 1,
+                "3": 1,
+                "4": 1
+            }
+        }
+    },
+    "preprocessing": [
+        "anonimisasi informasi pribadi",
+        "case folding",
+        "penghapusan URL",
+        "penghapusan tanda baca",
+        "normalisasi singkatan",
+        "tokenisasi berbasis spasi"
+    ],
+    "pemeriksaan_kemiripan": {
+        "metode": "TF-IDF karakter dengan cosine similarity",
+        "ambang": 0.92,
+        "pasangan_di_atas_ambang": 0,
+        "contoh_pasangan": []
+    },
+    "random_state": 42
+}

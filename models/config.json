@@ -1,0 +1,20 @@
+{
+  "project_name": "Klasifikasi Topik Pertanyaan Mahasiswa Chatbot FaST",
+  "model_version": "v1.0",
+  "selected_model": "Baseline_LogisticRegression",
+  "random_seed": 42,
+  "split_ratio": {
+    "train": 0.6,
+    "validation": 0.2,
+    "test": 0.2
+  },
+  "dataset_counts": {
+    "total_clean": 40,
+    "train": 24,
+    "validation": 8,
+    "test": 8
+  },
+  "validation_macro_f1": 0.26,
+  "test_macro_f1": 0.2133,
+  "confidence_threshold": 0.35
+}

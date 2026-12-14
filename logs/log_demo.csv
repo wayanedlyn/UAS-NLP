@@ -1,0 +1,21 @@
+timestamp,model_version,anonymized_query,status,predicted_id,predicted_topic,confidence,latency_ms,user_feedback,corrected_label
+2026-12-11T02:34:28,v1.0,,INVALID_INPUT,,,0.0,0.005,Validasi input kosong,
+2026-12-11T02:34:28,v1.0,Kapan jadwal pendaftaran seminar proposal dibuka?,SUCCESS,1,"Skripsi, Tugas Akhir & Seminar",0.4508,3.04,Sesuai,
+2026-12-11T02:34:28,v1.0,Bagaimana cara reset password SIAKAD yang lupa?,LOW_CONFIDENCE,3,"Fasilitas, Laboratorium & Akun Kampus",0.2977,1.425,Sesuai,
+2026-12-11T02:34:28,v1.0,Saya mau bayar UKT sekaligus minta surat izin penelitian dan reset Edlink,LOW_CONFIDENCE,2,Administrasi & Keuangan,0.3329,1.186,Kurang tepat (multi-topik),2
+2026-12-11T10:53:22,v1.0,,INVALID_INPUT,,,0.0,0.006,Validasi input kosong,
+2026-12-11T10:53:22,v1.0,Kapan jadwal pendaftaran seminar proposal dibuka?,SUCCESS,1,"Skripsi, Tugas Akhir & Seminar",0.4554,8.024,Sesuai,
+2026-12-11T10:53:22,v1.0,Bagaimana cara reset password SIAKAD yang lupa?,LOW_CONFIDENCE,3,"Fasilitas, Laboratorium & Akun Kampus",0.2994,0.966,Sesuai,
+2026-12-11T10:53:22,v1.0,Saya mau bayar UKT sekaligus minta surat izin penelitian dan reset Edlink,LOW_CONFIDENCE,2,Administrasi & Keuangan,0.3332,2.262,Kurang tepat (multi-topik),2
+2026-12-13T09:36:37,v1.0,,INVALID_INPUT,,,0.0,0.012,Validasi input kosong,
+2026-12-13T09:36:37,v1.0,,INVALID_INPUT,,,0.0,0.016,Validasi input kosong,
+2026-12-13T09:36:37,v1.0,Kapan jadwal pendaftaran seminar proposal dibuka?,SUCCESS,1,"Skripsi, Tugas Akhir & Seminar",0.4554,192.696,Sesuai,
+2026-12-13T09:36:37,v1.0,Kapan jadwal pendaftaran seminar proposal dibuka?,SUCCESS,1,"Skripsi, Tugas Akhir & Seminar",0.4554,235.692,Sesuai,
+2026-12-13T09:36:37,v1.0,Bagaimana cara reset password SIAKAD yang lupa?,LOW_CONFIDENCE,3,"Fasilitas, Laboratorium & Akun Kampus",0.2994,4.84,Sesuai,
+2026-12-13T09:36:37,v1.0,Bagaimana cara reset password SIAKAD yang lupa?,LOW_CONFIDENCE,3,"Fasilitas, Laboratorium & Akun Kampus",0.2994,9.128,Sesuai,
+2026-12-13T09:36:37,v1.0,Saya mau bayar UKT sekaligus minta surat izin penelitian dan reset Edlink,LOW_CONFIDENCE,2,Administrasi & Keuangan,0.3332,6.483,Kurang tepat (multi-topik),2
+2026-12-13T09:36:38,v1.0,Saya mau bayar UKT sekaligus minta surat izin penelitian dan reset Edlink,LOW_CONFIDENCE,2,Administrasi & Keuangan,0.3332,4.265,Kurang tepat (multi-topik),2
+2026-12-13T10:36:40,v1.0,,INVALID_INPUT,,,0.0,0.009,Validasi input kosong,
+2026-12-13T10:36:40,v1.0,Kapan jadwal pendaftaran seminar proposal dibuka?,SUCCESS,1,"Skripsi, Tugas Akhir & Seminar",0.4554,3.351,Sesuai,
+2026-12-13T10:36:40,v1.0,Bagaimana cara reset password SIAKAD yang lupa?,LOW_CONFIDENCE,3,"Fasilitas, Laboratorium & Akun Kampus",0.2994,0.481,Sesuai,
+2026-12-13T10:36:40,v1.0,Saya mau bayar UKT sekaligus minta surat izin penelitian dan reset Edlink,LOW_CONFIDENCE,2,Administrasi & Keuangan,0.3332,0.744,Kurang tepat (multi-topik),2
